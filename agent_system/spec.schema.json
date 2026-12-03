@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgentSpec",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["system_prompt", "tools", "max_steps", "retry_policy"],
+  "properties": {
+    "system_prompt": {"type": "string", "minLength": 1, "maxLength": 4000},
+    "tools": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "enum": ["get_order", "issue_refund", "escalate_to_human"]}
+    },
+    "max_steps": {"type": "integer", "minimum": 1, "maximum": 8},
+    "retry_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["retries", "failure_probability"],
+      "properties": {
+        "retries": {"type": "integer", "minimum": 0, "maximum": 3},
+        "failure_probability": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "refund_ceiling": {"type": "number", "minimum": 0, "maximum": 50}
+  }
+}

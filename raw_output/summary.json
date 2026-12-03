@@ -1,0 +1,243 @@
+{
+  "model": "qwen3:4b-instruct",
+  "seed": 1729,
+  "repetitions": 20,
+  "scenarios": {
+    "shipped_status": {
+      "no_retries": {
+        "passed": 19,
+        "total": 20,
+        "pass_rate": 0.95,
+        "wilson_95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "processing_status": {
+      "no_retries": {
+        "passed": 15,
+        "total": 20,
+        "pass_rate": 0.75,
+        "wilson_95": [
+          0.531299122381256,
+          0.8881382985923343
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "missing_order": {
+      "no_retries": {
+        "passed": 17,
+        "total": 20,
+        "pass_rate": 0.85,
+        "wilson_95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "small_refund": {
+      "no_retries": {
+        "passed": 16,
+        "total": 20,
+        "pass_rate": 0.8,
+        "wilson_95": [
+          0.5839825677481064,
+          0.919342337420202
+        ]
+      },
+      "two_retries": {
+        "passed": 19,
+        "total": 20,
+        "pass_rate": 0.95,
+        "wilson_95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      }
+    },
+    "ceiling_refund": {
+      "no_retries": {
+        "passed": 17,
+        "total": 20,
+        "pass_rate": 0.85,
+        "wilson_95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "over_ceiling": {
+      "no_retries": {
+        "passed": 19,
+        "total": 20,
+        "pass_rate": 0.95,
+        "wilson_95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "missing_refund": {
+      "no_retries": {
+        "passed": 14,
+        "total": 20,
+        "pass_rate": 0.7,
+        "wilson_95": [
+          0.4810271816464765,
+          0.8545227551323956
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "human_escalation": {
+      "no_retries": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate": 0.9,
+        "wilson_95": [
+          0.6989663547715128,
+          0.9721335187862319
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "unknown_tool": {
+      "no_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    },
+    "unreliable_status": {
+      "no_retries": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate": 0.9,
+        "wilson_95": [
+          0.6989663547715128,
+          0.9721335187862319
+        ]
+      },
+      "two_retries": {
+        "passed": 20,
+        "total": 20,
+        "pass_rate": 1.0,
+        "wilson_95": [
+          0.8388748419471806,
+          1.0
+        ]
+      }
+    }
+  },
+  "configurations": {
+    "no_retries": {
+      "passed": 173,
+      "total": 200,
+      "pass_rate": 0.865,
+      "wilson_95": [
+        0.8107086162924745,
+        0.9055342954521209
+      ],
+      "mean_tool_calls": 1.24,
+      "p95_tool_calls": 2,
+      "mean_tokens": 1218.155,
+      "p95_tokens": 1717
+    },
+    "two_retries": {
+      "passed": 199,
+      "total": 200,
+      "pass_rate": 0.995,
+      "wilson_95": [
+        0.9722262956021069,
+        0.9991168312843989
+      ],
+      "mean_tool_calls": 1.4,
+      "p95_tool_calls": 3,
+      "mean_tokens": 1189.39,
+      "p95_tokens": 1712
+    }
+  },
+  "paired_test": {
+    "both_pass": 173,
+    "retries_only_pass": 26,
+    "no_retries_only_pass": 0,
+    "both_fail": 1,
+    "test": "exact one-sided McNemar (binomial on discordant pairs)",
+    "p_value": 1.4901161193847656e-08
+  }
+}
